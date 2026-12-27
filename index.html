@@ -161,6 +161,27 @@
     .hv-row:hover { background:oklch(0.97 0.005 260); padding-left:16px; }
     .hv-card:hover { transform:translateY(-4px); border-color:#C9A227; box-shadow:0 8px 24px oklch(0 0 0 / 0.06); }
   </style>
+  <style>
+    /* Small screens. The layout above is set inline, hence !important. */
+    @media (max-width: 860px) {
+      [style*="repeat(4,1fr)"], [style*="repeat(5,1fr)"] { grid-template-columns: repeat(2,minmax(0,1fr)) !important; }
+    }
+    @media (max-width: 640px) {
+      html { scroll-padding-top: 72px; }
+      section[style*="96px 56px"], section[style*="110px 56px"] { padding: 64px 24px !important; }
+      section[style*="80px 56px 0"] { padding: 56px 24px 0 !important; }
+      header > div { padding-left: 24px !important; padding-right: 24px !important; }
+      #ptpmk-nav-mobile { padding-left: 24px !important; padding-right: 24px !important; }
+      footer { padding: 56px 24px !important; }
+      [style*="grid-template-columns:1fr 1fr"], [style*="repeat(4,1fr)"], [style*="repeat(5,1fr)"] { grid-template-columns: minmax(0,1fr) !important; }
+      [style*="gap:64px"], [style*="gap:48px"] { gap: 36px !important; }
+      .hv-row { flex-wrap: wrap; gap: 8px 16px !important; padding: 24px 0 !important; }
+      .hv-row > div { width: auto !important; }
+      .hv-row > h3 { width: auto !important; flex: 1; }
+      .hv-row > p { flex-basis: 100%; }
+      .hv-row:hover { background: none; }
+    }
+  </style>
 </head>
 <body>
 <div style="background:oklch(0.98 0.003 90);color:oklch(0.2 0.01 260);">
