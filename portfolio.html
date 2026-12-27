@@ -189,6 +189,7 @@
     .shot img{display:block;width:100%;height:auto}
     .work h3{font-size:clamp(24px,2.4vw,32px);line-height:1.2;margin-bottom:12px}
     .work .lead{font-size:17px;line-height:1.6;color:oklch(0.25 0.01 260)}
+    .work .lead + p{margin-top:12px}
     .work ul{margin:20px 0 24px;padding:0;list-style:none;font-size:15px;line-height:1.6;color:oklch(0.4 0.01 260)}
     .work li{position:relative;padding:5px 0 5px 20px}
     .work li::before{content:"";position:absolute;left:0;top:16px;width:10px;height:2px;background:#C9A227}
@@ -311,9 +312,11 @@
         <div>
           <h3>Pasarin</h3>
           <p class="lead">Smart classifieds for buying, selling and renting. Sellers write the way they chat, and the listing is drafted for them.</p>
+          <p>Pasarin builds AI into how sellers and buyers use it, to make buying and selling more efficient today. It drafts listings from a seller's own words, and both sides can connect their own AI assistants to search, post, ask and answer.</p>
           <ul>
             <li>Post from Telegram or the web</li>
             <li>Search in everyday language, by city and category</li>
+            <li>A recommender system that suggests listings from each visitor's own searches, likes and alerts, with the reason shown</li>
             <li>Search alerts, favourites, public questions and seller profiles</li>
             <li>Open data through RSS, a read-only API and an assistant connector</li>
           </ul>
@@ -336,15 +339,18 @@
         <a class="shot" href="https://marafm.com" tabindex="-1" aria-hidden="true"><img src="assets/portfolio/marafm.webp" alt="" width="1264" height="790"></a>
         <div>
           <h3>106.7 Mara FM</h3>
-          <p class="lead">The website, app and management information system of a music radio station in Bandung.</p>
+          <p class="lead">Integrated Media System v2.0: one system for a Bandung music radio station, on air and online.</p>
           <ul>
-            <li>Live stream, programme schedule, podcasts, news and studio chat for listeners</li>
-            <li>Online ad booking, with prices shown as you build a schedule</li>
-            <li>Management system for broadcast control, ad orders, contracts, invoices and listener analytics</li>
-            <li>Access set by staff role</li>
+            <li><strong>Website:</strong> live stream, programme schedule, podcasts, news and online ad booking</li>
+            <li><strong>App:</strong> the station on a phone, with studio chat</li>
+            <li><strong>Media player:</strong> live radio with song history and liked songs</li>
+            <li><strong>Remote studio:</strong> control the broadcast and join the talk room from a browser</li>
+            <li><strong>Integrated media scheduling:</strong> on-air schedule, programmes and social media posts in one studio</li>
+            <li><strong>Ad management:</strong> orders, contracts, invoices and payments</li>
+            <li><strong>Digital content management:</strong> articles, social media posts and app notifications</li>
+            <li><strong>Operational reports:</strong> listeners, ad orders and staff activity</li>
           </ul>
           <dl>
-            <div><dt>Scope</dt><dd>Website, app and management information system</dd></div>
             <div><dt>Station</dt><dd>Operated by PT Radio Maraghita</dd></div>
             <div><dt>Status</dt><dd>Running since April 2026</dd></div>
             <div><dt>Built with</dt><dd>Next.js, Flutter, Supabase, Cloudflare R2, OneSignal, Vercel</dd></div>
